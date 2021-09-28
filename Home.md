@@ -6,4 +6,4 @@ Histogramas
 
 Imagen BMP original
 
-
+![img](histograma_azul.PNG)
