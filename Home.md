@@ -18,3 +18,6 @@ Histograma Rojo
 
 ![img](https://github.com/JesusBibis/Actividad2.1/blob/9f456b1e7d09dea0438fc4dc35e0eb3c7dce56db/histograma_rojo.PNG)
 
+Histograma Escala Grises
+
+![img](https://github.com/JesusBibis/Actividad2.1/blob/384505256694cff01faf73613496231624a3a5f7/histograma_grises.PNG)
